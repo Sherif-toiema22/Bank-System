@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+cards:
+  message: "Welcome to Sherifbank cards related QA APIs "
+  contactDetails:
+    name: "sherif Toiema - QA Lead"
+    email: "Sherif@SherifBank.com"
+  onCallSupport:
+    - (20) 01035685475
+    - (20) 01277108249
