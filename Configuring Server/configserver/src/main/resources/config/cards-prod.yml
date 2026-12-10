@@ -1,0 +1,11 @@
+build:
+  version: "1.0"
+
+cards:
+  message: "Welcome to SherifBank cards related prod APIs "
+  contactDetails:
+    name: "Aly khalid - Product Owner"
+    email: "Aly@Sherifbank.com"
+  onCallSupport:
+    - (20) 01033116356
+    - (20) 01101954423

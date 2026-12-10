@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+cards:
+  message: "Welcome to SherifBank cards related prod APIs "
+  contactDetails:
+    name: "Tamer - Product Owner"
+    email: "Tamer@sherifbank.com"
+  onCallSupport:
+    - (20) 01147249742
+    - (20) 01275459291
